@@ -161,7 +161,7 @@ TEXTS = {
         "ad_title": "El título de tu oferta",
         "ad_text": "Un texto de hasta tres líneas con lo que ofreces.",
         "ad_open": "Ver oferta",
-        "ads_need": "Qué necesito para tu campaña",
+        "ads_need": "Qué necesito para tu anuncio",
         "needs": [
             "Nombre de la marca",
             "Título y texto del anuncio, en uno, dos o los tres idiomas",
@@ -169,14 +169,13 @@ TEXTS = {
             "Imagen cuadrada (opcional)",
             "Dónde quieres aparecer y fechas de inicio y fin",
         ],
-        "ads_rates": "Tarifas",
-        "ads_rates_p": "Depende de las ubicaciones y de la duración de la campaña. Escríbeme y te envío las tarifas.",
-        "ads_rates_link": "Pide las tarifas por email",
+        "ads_rates": "Sin coste",
+        "ads_rates_p": "GiraColchón es un proyecto personal sin ánimo de lucro. No cobro por los anuncios: elijo los que pueden ser útiles a quien usa la app.",
+        "ads_rates_link": "Propón tu anuncio por email",
         "ads_talk": "¿Hablamos?",
         "ads_talk_p": "Cuéntame qué vendes y buscamos juntos el mejor momento para enseñarlo.",
         "mail_subject": "Anunciarse en GiraColchón",
-        "mail_rates_subject": "Tarifas de GiraColchón",
-        "mail_body": "Empresa:\nProducto:\nWeb:\nFechas de la campaña:\n",
+        "mail_body": "Empresa:\nProducto:\nWeb:\nFechas del anuncio:\n",
         # Privacidad
         "privacy_title": "Política de privacidad · GiraColchón",
         "privacy_desc": "Política de privacidad de GiraColchón: sin cuentas, sin datos personales y todo guardado en tu móvil.",
@@ -323,7 +322,7 @@ TEXTS = {
         "ad_title": "El títol de la teua oferta",
         "ad_text": "Un text de fins a tres línies amb el que oferixes.",
         "ad_open": "Veure oferta",
-        "ads_need": "Què necessite per a la teua campanya",
+        "ads_need": "Què necessite per al teu anunci",
         "needs": [
             "Nom de la marca",
             "Títol i text de l'anunci, en un, dos o els tres idiomes",
@@ -331,14 +330,13 @@ TEXTS = {
             "Imatge quadrada (opcional)",
             "On vols aparéixer i dates d'inici i fi",
         ],
-        "ads_rates": "Tarifes",
-        "ads_rates_p": "Depén de les ubicacions i de la durada de la campanya. Escriu-me i t'envie les tarifes.",
-        "ads_rates_link": "Demana les tarifes per correu",
+        "ads_rates": "Sense cost",
+        "ads_rates_p": "GiraColchón és un projecte personal sense ànim de lucre. No cobre pels anuncis: trie els que poden ser útils a qui usa l'app.",
+        "ads_rates_link": "Proposa el teu anunci per correu",
         "ads_talk": "En parlem?",
         "ads_talk_p": "Conta'm què vens i busquem junts el millor moment per a ensenyar-ho.",
         "mail_subject": "Anunciar-se a GiraColchón",
-        "mail_rates_subject": "Tarifes de GiraColchón",
-        "mail_body": "Empresa:\nProducte:\nWeb:\nDates de la campanya:\n",
+        "mail_body": "Empresa:\nProducte:\nWeb:\nDates de l'anunci:\n",
         "privacy_title": "Política de privacitat · GiraColchón",
         "privacy_desc": "Política de privacitat de GiraColchón: sense comptes, sense dades personals i tot guardat al teu mòbil.",
         "privacy_h1": "Política de privacitat",
@@ -484,7 +482,7 @@ TEXTS = {
         "ad_title": "Your offer's title",
         "ad_text": "Up to three lines of text about what you offer.",
         "ad_open": "See offer",
-        "ads_need": "What I need for your campaign",
+        "ads_need": "What I need for your ad",
         "needs": [
             "Brand name",
             "Ad title and text, in one, two or all three languages",
@@ -492,14 +490,13 @@ TEXTS = {
             "Square image (optional)",
             "Where you want to appear, plus start and end dates",
         ],
-        "ads_rates": "Rates",
-        "ads_rates_p": "Rates depend on placements and campaign length. Email me and I will send them to you.",
-        "ads_rates_link": "Ask for rates by email",
+        "ads_rates": "Free of charge",
+        "ads_rates_p": "GiraColchón is a personal, non-profit project. I do not charge for ads: I choose the ones that can be useful to the people who use the app.",
+        "ads_rates_link": "Suggest your ad by email",
         "ads_talk": "Shall we talk?",
         "ads_talk_p": "Tell me what you sell and we will find the best moment to show it together.",
         "mail_subject": "Advertising on GiraColchón",
-        "mail_rates_subject": "GiraColchón rates",
-        "mail_body": "Company:\nProduct:\nWebsite:\nCampaign dates:\n",
+        "mail_body": "Company:\nProduct:\nWebsite:\nAd dates:\n",
         "privacy_title": "Privacy policy · GiraColchón",
         "privacy_desc": "GiraColchón privacy policy: no accounts, no personal data, everything stored on your phone.",
         "privacy_h1": "Privacy policy",
@@ -818,7 +815,7 @@ def page_ads(lang):
 <section class="section"><div class="wrap two-col">
 <div class="stack" style="gap:24px"><h2 class="section-title" style="font-size:40px">{t['ads_need']}</h2><ul class="list">{needs}</ul></div>
 <div class="card stack"><h2 style="font-size:32px">{t['ads_rates']}</h2><p class="muted" style="font-size:18px">{t['ads_rates_p']}</p>
-<a href="{mailto(t['mail_rates_subject'])}" style="font-weight:600">{t['ads_rates_link']}</a></div>
+<a href="{mailto(t['mail_subject'], t['mail_body'])}" style="font-weight:600">{t['ads_rates_link']}</a></div>
 </div></section>
 <section class="section" style="padding-top:0"><div class="wrap">
 <div class="cta"><div class="stack" style="gap:12px"><h2>{t['ads_talk']}</h2><p>{t['ads_talk_p']}</p></div>
