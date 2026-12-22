@@ -23,6 +23,7 @@ DOMAIN = "giracolchon.martinezpenya.es"
 BASE_URL = f"https://{DOMAIN}"
 EMAIL = "contacto@martinezpenya.es"
 AUTHOR_SITE = "https://martinezpenya.es"
+COFFEE = "https://buymeacoffee.com/martinezpenya"
 # El APK se publica en Releases de este repo; «latest» apunta siempre a la última versión.
 APK_URL = "https://github.com/martinezpenya/giracolchon-web/releases/latest/download/giracolchon.apk"
 
@@ -30,14 +31,14 @@ APK_URL = "https://github.com/martinezpenya/giracolchon-web/releases/latest/down
 # versiones nuevas y comprueba la SHA-256 del APK antes de instalarlo.
 # Al publicar una versión: crear la release vX.Y.Z con giracolchon.apk y actualizar esto.
 RELEASE = {
-    "version": "1.0.3",
-    "build": 4,
-    "sha256": "f7530c9786912a80c86cff45669f729217919c08aa7dea5d6acc86fefbc39981",
+    "version": "1.0.4",
+    "build": 5,
+    "sha256": "5b2967f68012e03c588ee2d0ae1e2a28d94da8edb2fdc8e01016b2547953783b",
     "size": 66274760,
     "notes": {
-        "es": "Opción «El mismo día del último giro» y botón «Invítame a un café».",
-        "ca": "Opció «El mateix dia de l'últim gir» i botó «Convida'm a un cafè».",
-        "en": "“Same day as the last rotation” option and a “Buy me a coffee” button.",
+        "es": "Cambios internos para preparar la versión de Google Play.",
+        "ca": "Canvis interns per a preparar la versió de Google Play.",
+        "en": "Internal changes to prepare the Google Play version.",
     },
 }
 YEAR = 2026
@@ -128,6 +129,10 @@ TEXTS = {
         "biz_h2": "¿Tu marca es del sector del descanso?",
         "biz_p": "Llega a personas que cuidan su colchón justo cuando se les acaba la garantía o toca renovarlo.",
         "biz_btn": "Anúnciate",
+        "coffee_kicker": "Apoya el proyecto",
+        "coffee_h2": "¿Te resulta útil GiraColchón?",
+        "coffee_p": "La app es gratuita y la hago en mi tiempo libre. Si te ayuda a cuidar tu colchón, puedes invitarme a un café.",
+        "coffee_btn": "Invítame a un café",
         # Anúnciate
         "ads_title": "Anúnciate en GiraColchón",
         "ads_desc": "Anuncia colchones, almohadas, somieres o ropa de cama a personas que cuidan su descanso, justo cuando más les interesa.",
@@ -176,7 +181,7 @@ TEXTS = {
         "privacy_title": "Política de privacidad · GiraColchón",
         "privacy_desc": "Política de privacidad de GiraColchón: sin cuentas, sin datos personales y todo guardado en tu móvil.",
         "privacy_h1": "Política de privacidad",
-        "updated": "Última actualización: 28 de septiembre de 2026",
+        "updated": "Última actualización: 22 de diciembre de 2026",
         "toc": "En esta página",
         "summary": "<strong>En resumen:</strong> GiraColchón no tiene cuentas, no recoge datos personales y guarda todo lo que introduces solo en tu móvil.",
         "legal": [
@@ -194,10 +199,14 @@ TEXTS = {
                 "Para mostrar ofertas, la app descarga como mucho una vez al día un catálogo público desde {domain}. La petición no incluye ningún identificador tuyo ni datos de tus colchones. Como en cualquier conexión a internet, el servidor recibe la dirección IP del móvil.",
                 "No hay redes publicitarias ni perfiles. Si abres un anuncio, se abre la web del anunciante en tu navegador, con su propia política.",
             ]),
+            ("actualizaciones", "Actualizaciones", [
+                "Solo en la versión que se descarga de esta web (en Google Play las actualizaciones las gestiona la tienda): la app descarga como mucho cada 12 horas un archivo público ({domain}/version.json) para saber si hay una versión nueva, y el APK desde GitHub si decides instalarla. Estas peticiones no incluyen ningún dato tuyo; como en cualquier conexión, el servidor recibe la dirección IP.",
+            ]),
             ("permisos", "Permisos", [
                 ["<strong>Notificaciones y alarmas exactas:</strong> para avisarte a la hora que elijas.",
                  "<strong>Inicio del dispositivo:</strong> para volver a programar los avisos después de reiniciar.",
-                 "<strong>Internet:</strong> solo para el catálogo de anuncios.",
+                 "<strong>Internet:</strong> para el catálogo de anuncios y, en la versión de esta web, las actualizaciones.",
+                 "<strong>Instalar aplicaciones:</strong> solo en la versión de esta web, para instalar las actualizaciones de la propia app.",
                  "<strong>Fotos y documentos:</strong> solo los que eliges tú desde el selector del sistema."],
             ]),
             ("derechos", "Tus derechos", [
@@ -283,6 +292,10 @@ TEXTS = {
         "biz_h2": "La teua marca és del sector del descans?",
         "biz_p": "Arriba a persones que cuiden el seu matalàs just quan se'ls acaba la garantia o toca renovar-lo.",
         "biz_btn": "Anuncia't",
+        "coffee_kicker": "Dona suport al projecte",
+        "coffee_h2": "Et resulta útil GiraColchón?",
+        "coffee_p": "L'app és gratuïta i la faig en el meu temps lliure. Si t'ajuda a cuidar el matalàs, em pots convidar a un cafè.",
+        "coffee_btn": "Convida'm a un cafè",
         "ads_title": "Anuncia't a GiraColchón",
         "ads_desc": "Anuncia matalassos, coixins, somiers o roba de llit a persones que cuiden el seu descans, just quan més els interessa.",
         "ads_kicker": "Per a empreses del sector del descans",
@@ -329,7 +342,7 @@ TEXTS = {
         "privacy_title": "Política de privacitat · GiraColchón",
         "privacy_desc": "Política de privacitat de GiraColchón: sense comptes, sense dades personals i tot guardat al teu mòbil.",
         "privacy_h1": "Política de privacitat",
-        "updated": "Última actualització: 28 de setembre de 2026",
+        "updated": "Última actualització: 22 de desembre de 2026",
         "toc": "En esta pàgina",
         "summary": "<strong>En resum:</strong> GiraColchón no té comptes, no arreplega dades personals i guarda tot el que introduïxes només al teu mòbil.",
         "legal": [
@@ -347,10 +360,14 @@ TEXTS = {
                 "Per a mostrar ofertes, l'app descarrega com a molt una vegada al dia un catàleg públic des de {domain}. La petició no inclou cap identificador teu ni dades dels teus matalassos. Com en qualsevol connexió a internet, el servidor rep l'adreça IP del mòbil.",
                 "No hi ha xarxes publicitàries ni perfils. Si obris un anunci, s'obri la web de l'anunciant en el teu navegador, amb la seua pròpia política.",
             ]),
+            ("actualitzacions", "Actualitzacions", [
+                "Només en la versió que es descarrega d'esta web (en Google Play les actualitzacions les gestiona la botiga): l'app descarrega com a molt cada 12 hores un arxiu públic ({domain}/version.json) per a saber si hi ha una versió nova, i l'APK des de GitHub si decidixes instal·lar-la. Estes peticions no inclouen cap dada teua; com en qualsevol connexió, el servidor rep l'adreça IP.",
+            ]),
             ("permisos", "Permisos", [
                 ["<strong>Notificacions i alarmes exactes:</strong> per a avisar-te a l'hora que tries.",
                  "<strong>Inici del dispositiu:</strong> per a tornar a programar els avisos després de reiniciar.",
-                 "<strong>Internet:</strong> només per al catàleg d'anuncis.",
+                 "<strong>Internet:</strong> per al catàleg d'anuncis i, en la versió d'esta web, les actualitzacions.",
+                 "<strong>Instal·lar aplicacions:</strong> només en la versió d'esta web, per a instal·lar les actualitzacions de la mateixa app.",
                  "<strong>Fotos i documents:</strong> només els que tries tu des del selector del sistema."],
             ]),
             ("drets", "Els teus drets", [
@@ -436,6 +453,10 @@ TEXTS = {
         "biz_h2": "Is your brand in the sleep industry?",
         "biz_p": "Reach people who look after their mattress right when the warranty runs out or it is time to replace it.",
         "biz_btn": "Advertise",
+        "coffee_kicker": "Support the project",
+        "coffee_h2": "Do you find GiraColchón useful?",
+        "coffee_p": "The app is free and I build it in my spare time. If it helps you look after your mattress, you can buy me a coffee.",
+        "coffee_btn": "Buy me a coffee",
         "ads_title": "Advertise on GiraColchón",
         "ads_desc": "Advertise mattresses, pillows, bed bases or bedding to people who care about their sleep, right when it matters most to them.",
         "ads_kicker": "For businesses in the sleep industry",
@@ -482,7 +503,7 @@ TEXTS = {
         "privacy_title": "Privacy policy · GiraColchón",
         "privacy_desc": "GiraColchón privacy policy: no accounts, no personal data, everything stored on your phone.",
         "privacy_h1": "Privacy policy",
-        "updated": "Last updated: 28 September 2026",
+        "updated": "Last updated: 22 December 2026",
         "toc": "On this page",
         "summary": "<strong>In short:</strong> GiraColchón has no accounts, collects no personal data and keeps everything you enter on your phone only.",
         "legal": [
@@ -500,10 +521,14 @@ TEXTS = {
                 "To show offers, the app downloads a public catalogue from {domain} at most once a day. The request contains no identifier of yours and no data about your mattresses. As with any internet connection, the server receives the phone's IP address.",
                 "There are no ad networks and no profiling. If you open an ad, the advertiser's website opens in your browser, under its own policy.",
             ]),
+            ("updates", "Updates", [
+                "Only in the version downloaded from this website (on Google Play the store handles updates): at most every 12 hours the app downloads a public file ({domain}/version.json) to know whether there is a new version, and the APK from GitHub if you decide to install it. These requests include none of your data; as with any connection, the server receives the IP address.",
+            ]),
             ("permissions", "Permissions", [
                 ["<strong>Notifications and exact alarms:</strong> to remind you at the time you choose.",
                  "<strong>Device start-up:</strong> to reschedule reminders after a restart.",
-                 "<strong>Internet:</strong> only for the ad catalogue.",
+                 "<strong>Internet:</strong> for the ad catalogue and, in the version from this website, updates.",
+                 "<strong>Install apps:</strong> only in the version from this website, to install updates of the app itself.",
                  "<strong>Photos and documents:</strong> only the ones you pick in the system picker."],
             ]),
             ("rights", "Your rights", [
@@ -570,6 +595,7 @@ def svg(paths, size=28, color="#4a5fa8", width=1.7):
             f'stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths}</svg>')
 
 ICONS = {
+    "coffee": '<path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2v3M12 2v3"/>',
     "bell": '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
     "rotate": '<path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/>',
     "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
@@ -748,6 +774,10 @@ def page_home(lang):
 <section class="section" style="padding-top:0"><div class="wrap">
 <div class="cta"><div class="stack" style="gap:12px;max-width:760px"><div class="kicker">{t['biz_kicker']}</div><h2>{t['biz_h2']}</h2><p>{t['biz_p']}</p></div>
 <a class="btn btn-light" href="{rel(slug, SLUGS['ads'][lang])}">{t['biz_btn']}</a></div>
+</div></section>
+<section class="section" id="cafe" style="padding-top:0"><div class="wrap">
+<div class="split"><div class="stack" style="gap:12px;max-width:760px"><div class="kicker">{t['coffee_kicker']}</div><h2 class="section-title">{t['coffee_h2']}</h2><p class="muted" style="font-size:18px">{t['coffee_p']}</p></div>
+<a class="btn btn-dark" href="{COFFEE}">{svg(ICONS['coffee'], 22, '#ffffff', 1.9)}{t['coffee_btn']}</a></div>
 </div></section>"""
     return layout(lang, "home", t["home_title"], t["home_desc"], hero, main)
 
