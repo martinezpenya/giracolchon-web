@@ -1,12 +1,12 @@
 {
-  "version": "1.0.4",
-  "build": 5,
-  "sha256": "5b2967f68012e03c588ee2d0ae1e2a28d94da8edb2fdc8e01016b2547953783b",
+  "version": "1.0.5",
+  "build": 6,
+  "sha256": "dbdc10dcad9c8fd7fe20e9d20ac85217602ef542e4180b7a62206b061735aadb",
   "size": 66274760,
   "notes": {
-    "es": "Cambios internos para preparar la versión de Google Play.",
-    "ca": "Canvis interns per a preparar la versió de Google Play.",
-    "en": "Internal changes to prepare the Google Play version."
+    "es": "Si eliges un día fijo para girar el colchón, un pequeño retraso ya no desplaza el calendario: el siguiente giro será el día más cercano.",
+    "ca": "Si tries un dia fix per a girar el matalàs, un xicotet retard ja no desplaça el calendari: el gir següent serà el dia més pròxim.",
+    "en": "If you choose a fixed day to rotate your mattress, a small delay no longer shifts the schedule: the next rotation will be on the nearest day."
   },
-  "url": "https://github.com/martinezpenya/giracolchon-web/releases/download/v1.0.4/giracolchon.apk"
+  "url": "https://github.com/martinezpenya/giracolchon-web/releases/download/v1.0.5/giracolchon.apk"
 }
